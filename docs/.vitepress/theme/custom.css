@@ -2625,3 +2625,18 @@ table {
     margin-bottom: 18px;
   }
 }
+
+/* ── API version toggle ─────────────────────────────── */
+/* Room for the toggle next to the menus: a narrower search box and tighter menus on smaller screens */
+@media (min-width: 1025px) and (max-width: 1599px) {
+  .VPNavBarSearch .DocSearch-Button {
+    width: 260px !important;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1359px) {
+  .VPNavBarMenu {
+    gap: 22px !important;
+    margin-left: 24px !important;
+  }
+}

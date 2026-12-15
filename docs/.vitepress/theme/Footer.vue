@@ -64,21 +64,21 @@ import { withBase } from "vitepress";
         <div class="footer-section">
           <h4 class="footer-heading">Documentation</h4>
           <ul class="footer-links">
-            <li><a :href="withBase('/get-started/')">Get Started</a></li>
+            <li><a :href="withBase('/v2/')">Get Started</a></li>
             <li>
-              <a :href="withBase('/get-started/quick-start')">Quick Start</a>
+              <a :href="withBase('/v2/quickstart')">Quickstart</a>
             </li>
             <li>
-              <a :href="withBase('/get-started/authentication')"
+              <a :href="withBase('/v2/authentication')"
                 >Authentication</a
               >
             </li>
             <li>
-              <a :href="withBase('/get-started/supported-networks')"
+              <a :href="withBase('/v2/reference/networks')"
                 >Supported Networks</a
               >
             </li>
-            <li><a :href="withBase('/api-reference/')">API Reference</a></li>
+            <li><a :href="withBase('/v2/reference/')">API Reference</a></li>
           </ul>
         </div>
 
@@ -92,13 +92,13 @@ import { withBase } from "vitepress";
               >
             </li>
             -->
-            <li><a :href="withBase('/get-started/webhooks')">Webhooks</a></li>
-            <li><a :href="withBase('/testing/')">Testing Tools</a></li>
+            <li><a :href="withBase('/v2/webhooks')">Webhooks</a></li>
+            <li><a :href="withBase('/v2/testing')">Testing</a></li>
             <li>
-              <a :href="withBase('/integration/environments')">Environments</a>
+              <a :href="withBase('/v2/#environments')">Environments</a>
             </li>
             <li>
-              <a :href="withBase('/security/best-practices')">Security</a>
+              <a :href="withBase('/v2/go-live-checklist')">Go-Live Checklist</a>
             </li>
           </ul>
         </div>
@@ -108,9 +108,7 @@ import { withBase } from "vitepress";
           <h4 class="footer-heading">Support</h4>
           <ul class="footer-links">
             <li>
-              <a :href="withBase('/testing/troubleshooting')"
-                >Troubleshooting</a
-              >
+              <a :href="withBase('/v2/errors')">Errors</a>
             </li>
             <!-- <li>
               <a href="https://github.com/bitxpay/issues" target="_blank"
@@ -139,7 +137,7 @@ import { withBase } from "vitepress";
                 >Contact Us</a
               >
             </li> -->
-            <li><a :href="withBase('/security/')">Security</a></li>
+            <li><a :href="withBase('/v2/authentication#keep-your-keys-safe')">Security</a></li>
             <!-- <li>
               <a href="https://bitx.es/privacy-policy" target="_blank"
                 >Privacy Policy</a

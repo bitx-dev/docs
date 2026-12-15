@@ -8,7 +8,9 @@
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs",
     "docs:sync": "node scripts/sync-api-docs.mjs",
-    "docs:check-sync": "node scripts/sync-api-docs.mjs --check"
+    "docs:check-sync": "node scripts/sync-api-docs.mjs --check",
+    "docs:v2": "node scripts/build-v2-docs.mjs",
+    "docs:check-v2": "node scripts/build-v2-docs.mjs --check"
   },
   "devDependencies": {
     "@types/node": "^25.6.0",

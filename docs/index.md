@@ -10,10 +10,10 @@ hero:
   actions:
     - theme: brand
       text: "Get Started →"
-      link: /get-started/
+      link: /v2/
     - theme: alt
       text: API References
-      link: /api-reference/
+      link: /v2/reference/
 
 features:
   - icon:
@@ -75,51 +75,49 @@ import { withBase } from 'vitepress'
 <section class="popular-resources-section">
 <h2  class="doc-resources-title">Popular Resources</h2>
 <div class="popular-resources">
-  <a :href="withBase('/get-started/quick-start')" class="resource-card">
+  <a :href="withBase('/v2/quickstart')" class="resource-card">
     <div class="resource-icon">
       <img :src="withBase('/icons/quick-start.svg')" alt="" />
     </div>
     <div class="resource-content">
-      <h4>Quick Start</h4>
-      <p>Get up and running in 5 minutes</p>
+      <h4>Quickstart</h4>
+      <p>From a new API key to a paid payment link</p>
     </div>
   </a>
-  <a :href="withBase('/get-started/authentication')" class="resource-card">
+  <a :href="withBase('/v2/authentication')" class="resource-card">
     <div class="resource-icon">
       <img :src="withBase('/icons/authentication.svg')" alt="" />
     </div>
     <div class="resource-content">
       <h4>Authentication</h4>
-      <p>Secure your API integration</p>
+      <p>Sign every request with your API key</p>
     </div>
   </a>
-  
-  <a :href="withBase('/get-started/supported-networks')" class="resource-card">
+  <a :href="withBase('/v2/reference/networks')" class="resource-card">
     <div class="resource-icon">
       <img :src="withBase('/icons/networks.svg')" alt="" />
     </div>
     <div class="resource-content">
       <h4>Networks</h4>
-      <p>16 supported blockchains</p>
+      <p>Networks and assets your payers can use</p>
     </div>
   </a>
-  
-  <a :href="withBase('/api-reference/payments')" class="resource-card">
+  <a :href="withBase('/v2/reference/payment-links')" class="resource-card">
     <div class="resource-icon">
       <img :src="withBase('/icons/payment-api.svg')" alt="" />
     </div>
     <div class="resource-content">
-      <h4>Payment API</h4>
-      <p>Create and manage payments</p>
+      <h4>Payment Links API</h4>
+      <p>Create and manage payment links</p>
     </div>
   </a>
-  <a :href="withBase('/sdks/')" class="resource-card">
+  <a :href="withBase('/v2/webhooks')" class="resource-card">
     <div class="resource-icon">
       <img :src="withBase('/icons/developer-first-api.svg')" alt="" />
     </div>
     <div class="resource-content">
-      <h4>SDKs & Libraries</h4>
-      <p>Official SDKs for fast integration</p>
+      <h4>Webhooks</h4>
+      <p>Receive a signed event for every change</p>
     </div>
   </a>
 </div>
@@ -139,15 +137,31 @@ import { withBase } from 'vitepress'
     <h3>Get Started</h3>
   </div>
   <div class="doc-card-desc-container">
-  <p class="doc-card-desc">Everything you need to integrate BITXpay into your application</p>
-  <ul class="doc-links">
-    <li><a :href="withBase('/get-started/')">Introduction</a></li>
-    <li><a :href="withBase('/get-started/supported-networks')">Supported Networks</a></li>
-    <li><a :href="withBase('/get-started/authentication')">Authentication</a></li>
-    <li><a :href="withBase('/get-started/quick-start')">Quick Start Guide</a></li>
-    <li><a :href="withBase('/sdks/')">SDKs & Libraries</a></li>
-    <li><a :href="withBase('/get-started/webhooks')">Webhooks</a></li>
-  </ul>
+    <p class="doc-card-desc">Everything you need to integrate BITXpay into your application</p>
+    <ul class="doc-links">
+      <li><a :href="withBase('/v2/')">Overview</a></li>
+      <li><a :href="withBase('/v2/quickstart')">Quickstart</a></li>
+      <li><a :href="withBase('/v2/authentication')">Authentication</a></li>
+      <li><a :href="withBase('/v2/making-requests')">Making Requests</a></li>
+      <li><a :href="withBase('/v2/errors')">Errors</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="doc-card">
+  <div class="doc-card-header">
+    <div class="doc-icon">
+      <img :src="withBase('/icons/integration.svg')" alt="" />
+    </div>
+    <h3>Guides</h3>
+  </div>
+  <div class="doc-card-desc-container">
+    <p class="doc-card-desc">Step-by-step guides for payments, subscriptions and events</p>
+    <ul class="doc-links">
+      <li><a :href="withBase('/v2/payment-links')">Accept Payments with Payment Links</a></li>
+      <li><a :href="withBase('/v2/subscriptions')">Sell Subscriptions</a></li>
+      <li><a :href="withBase('/v2/webhooks')">Webhooks</a></li>
+    </ul>
   </div>
 </div>
 
@@ -159,11 +173,13 @@ import { withBase } from 'vitepress'
     <h3>API Reference</h3>
   </div>
   <div class="doc-card-desc-container">
-    <p class="doc-card-desc">Complete API documentation and endpoint references</p>
+    <p class="doc-card-desc">Every endpoint, object and field</p>
     <ul class="doc-links">
-      <li><a :href="withBase('/api-reference/')">API Overview</a></li>
-      <li><a :href="withBase('/api-reference/authentication')">Authentication</a></li>
-      <li><a :href="withBase('/api-reference/payments')">Payment Links API</a></li>
+      <li><a :href="withBase('/v2/reference/')">All Endpoints</a></li>
+      <li><a :href="withBase('/v2/reference/customers')">Customers</a></li>
+      <li><a :href="withBase('/v2/reference/payment-links')">Payment Links</a></li>
+      <li><a :href="withBase('/v2/reference/subscriptions')">Subscriptions</a></li>
+      <li><a :href="withBase('/v2/reference/webhook-endpoints')">Webhook Endpoints</a></li>
     </ul>
   </div>
 </div>
@@ -173,17 +189,15 @@ import { withBase } from 'vitepress'
     <div class="doc-icon">
       <img :src="withBase('/icons/tools.svg')" alt="" />
     </div>
-    <h3>Testing & Tools</h3>
+    <h3>Testing</h3>
   </div>
-   <div class="doc-card-desc-container">
-      <p class="doc-card-desc">Test your integration with our comprehensive tools</p>
-      <ul class="doc-links">
-        <li><a :href="withBase('/testing/')">Testing Overview</a></li>
-        <li><a :href="withBase('/testing/postman-setup')">Postman Setup</a></li>
-        <li><a :href="withBase('/testing/api-testing-tools')">API Testing Tools</a></li>
-        <li><a :href="withBase('/testing/troubleshooting')">Troubleshooting</a></li>
-      </ul>
-   </div>
+  <div class="doc-card-desc-container">
+    <p class="doc-card-desc">Test your integration before you accept real payments</p>
+    <ul class="doc-links">
+      <li><a :href="withBase('/v2/testing')">Testing</a></li>
+      <li><a :href="withBase('/v2/go-live-checklist')">Go-Live Checklist</a></li>
+    </ul>
+  </div>
 </div>
 
 <div class="doc-card">
@@ -191,31 +205,13 @@ import { withBase } from 'vitepress'
     <div class="doc-icon">
       <img :src="withBase('/icons/security-v2.svg')" alt="" />
     </div>
-    <h3>Security</h3>
+    <h3>Migration</h3>
   </div>
-   <div class="doc-card-desc-container">
-      <p class="doc-card-desc">Security best practices and guidelines</p>
-      <ul class="doc-links">
-        <li><a :href="withBase('/security/')">Security Overview</a></li>
-        <li><a :href="withBase('/security/authentication')">Authentication Security</a></li>
-        <li><a :href="withBase('/security/best-practices')">Best Practices</a></li>
-      </ul>
-   </div>
-</div>
-
-<div class="doc-card">
-  <div class="doc-card-header">
-     <div class="doc-icon">
-      <img :src="withBase('/icons/integration.svg')" alt="" />
-    </div>
-    <h3>Integration</h3>
-  </div>
-   <div class="doc-card-desc-container">
-     <p class="doc-card-desc">Integration guides and environment setup</p>
+  <div class="doc-card-desc-container">
+    <p class="doc-card-desc">Move an existing integration from API v1</p>
     <ul class="doc-links">
-      <li><a :href="withBase('/integration/')">Integration Overview</a></li>
-      <li><a :href="withBase('/integration/webhooks')">Webhook Integration</a></li>
-      <li><a :href="withBase('/integration/environments')">Environments</a></li>
+      <li><a :href="withBase('/v2/migrate-from-v1')">Migrate from API v1</a></li>
+      <li><a :href="withBase('/get-started/')">API v1 Documentation</a></li>
     </ul>
   </div>
 </div>
@@ -223,32 +219,15 @@ import { withBase } from 'vitepress'
 <div class="doc-card">
   <div class="doc-card-header">
     <div class="doc-icon">
-      <img :src="withBase('/icons/developer-first-api.svg')" alt="" />
-    </div>
-    <h3>SDKs & Libraries</h3>
-  </div>
-  <div class="doc-card-desc-container">
-    <p class="doc-card-desc">Official SDKs to integrate BITXpay faster</p>
-    <ul class="doc-links">
-      <li><a :href="withBase('/sdks/')">SDK Overview</a></li>
-      <li><a :href="withBase('/sdks/javascript-sdk')">JavaScript / TypeScript SDK</a></li>
-      <li><a :href="withBase('/sdks/wallet-sdk')">Wallet SDK</a></li>
-    </ul>
-  </div>
-</div>
-
-<div class="doc-card">
-  <div class="doc-card-header">
-     <div class="doc-icon">
       <img :src="withBase('/icons/contribute.svg')" alt="" />
     </div>
     <h3>Contribute</h3>
   </div>
- <div class="doc-card-desc-container">
+  <div class="doc-card-desc-container">
     <p class="doc-card-desc">Help us improve BITXpay documentation</p>
     <ul class="doc-links">
-     <li><a :href="withBase('/contribution/')">Contribution Guidelines</a></li>
-   </ul>
+      <li><a :href="withBase('/contribution/')">Contribution Guidelines</a></li>
+    </ul>
   </div>
 </div>
 

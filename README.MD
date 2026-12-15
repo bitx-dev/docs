@@ -4,7 +4,7 @@ The published VitePress documentation is in `docs/`. To work on it:
 
 ```bash
 npm install
-npm run docs:dev
+
 npm run docs:build
 ```
 
@@ -15,6 +15,17 @@ npm run docs:sync        # regenerate event field tables/schema/examples, routes
 npm run docs:check-sync  # fail when generated references differ from the backend
 npm run docs:build
 ```
+
+API v2 is the documentation of the site: the home page, the navigation bar and the search lead to the pages under `docs/v2/`. API v1 is obsolete. Its pages (`get-started`, `api-reference`, `sdks`, `integration`, `security` and `testing`) stay available behind the **API v2 / v1** toggle in the navigation bar, with one shared sidebar and a notice on every page. `docs/.vitepress/config/api-versions.ts` lists the v1 folders.
+
+The API v2 pages are generated from `MERCHANT_API_V2.md` in the repository root. Edit that file, never the pages:
+
+```bash
+npm run docs:v2        # split MERCHANT_API_V2.md into the pages under docs/v2
+npm run docs:check-v2  # fail when the pages differ from MERCHANT_API_V2.md
+```
+
+A new section in `MERCHANT_API_V2.md` also needs a line in the page maps of `scripts/build-v2-docs.mjs` and an entry in the `/v2/` sidebar of `docs/.vitepress/config.ts`.
 
 Set `BITXPAY_API_DIR` to use another backend checkout. Generated pages are `docs/api-reference/webhook-events.md`, `public-api-routes.md`, and `data-models.md`; downloadable contracts/examples are under `docs/public/webhooks` and `docs/public/api`. The sync command reads event constants, event-to-payload mappings, Go JSON/query tags, and route registrations directly. New event types or webhook fields without a reviewed description fail generation.
 
