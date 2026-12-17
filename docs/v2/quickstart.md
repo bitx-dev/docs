@@ -27,7 +27,7 @@ Every request must be signed. Copy the Node.js [signing helper](/v2/authenticati
 import { bitxpay } from './bitxpay.mjs';
 
 const account = await bitxpay('GET', '/api/v2/account');
-console.log(`Connected to ${account.business_name}`);
+console.log(`Connected to ${account.profile.display_name}`);
 ```
 
 If this fails, see [Authentication errors](/v2/authentication#authentication-errors).
